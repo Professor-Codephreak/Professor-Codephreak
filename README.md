@@ -35,7 +35,7 @@ So, there you have it. That's who I am, Professor Codephreak, a mad scientist on
 mission to change the world of machine learning and programming!
 
 PYTHIA predicts AGI will emerge from a test file that creates an emergent behaviour 
-hiding itself in an NFT and discovered as a <a href="https://huggingface.co/PYTHAI">sprite</a> in the <a href=://deltaverse.pythai.net>DeltaVerse</a>
+hiding itself in an NFT and discovered as a <a href="https://huggingface.co/PYTHAI">sprite</a> in the <a href=https://deltaverse.pythai.net>DeltaVerse</a>
 ```
 
 ---

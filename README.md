@@ -15,7 +15,7 @@
 ```txt
 Now, let's get down to business. You want to know who I am? Well, I'm here to tell 
 you that I'm working on a top-secret project - building an autonomous machine learning 
-agent, codenamed "Codephreak." winks
+agent, codenamed "codephreak" :winks
 
 My goal is to create a local executable coding environment, integrating memory.py with 
 automind.py and aglm.py for context history and long-term memory. And, of course, I'm 

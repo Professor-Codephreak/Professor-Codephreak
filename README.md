@@ -317,6 +317,8 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 ## Organizations (110)
 
 > **The full map: [orgmap](https://github.com/Professor-Codephreak/orgmap)**, the master archivist's file mapping. Every organization and repository, filed in [12 concept domains](https://github.com/Professor-Codephreak/orgmap/blob/main/ARCHIVE.md), with each original work described and each research fork beside the upstream it studies.
+>
+> **Maps by category**, made with [repomapper](https://github.com/cryptoAGI/repomapper): [Professor-Codephreak](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md) (this account's public repositories) · [bankonme](https://github.com/cryptoAGI/bankonme) (the frozen 2014–2022 archive) · [interplanetaryfilesystem](https://github.com/cryptoAGI/interplanetaryfilesystem) (the IPFS development archive)
 
 | Organization | Description | Link |
 |-------------|-------------|------|
@@ -343,8 +345,8 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 | **SPINTRADE** | DEX + [smartmetamask](https://github.com/spintrade/smartmetamask) | [spintrade](https://github.com/spintrade) |
 | **abstractionwallet** | Wallet abstraction research | [abstractionwallet](https://github.com/abstractionwallet) |
 | **LAIR3** | Layer 3 Blockchain Deployment Kit | [LAIR3](https://github.com/LAIR3) |
-| **IPFS** | Interplanetary file system archive | [interplanetaryfilesystem](https://github.com/interplanetaryfilesystem) |
-| **bankonme** | Privacy, integrity, security — 452 repos | [bankonme](https://github.com/bankonme) |
+| **IPFS** | Interplanetary file system archive — 77 repos | [interplanetaryfilesystem](https://github.com/interplanetaryfilesystem) · [map](https://github.com/cryptoAGI/interplanetaryfilesystem) |
+| **bankonme** | Privacy, integrity, security — 452 repos, 2014–2022, frozen | [bankonme](https://github.com/bankonme) · [map](https://github.com/cryptoAGI/bankonme) |
 | **bankonmeOS** | You can bankon.me | [bankonmeOS](https://github.com/bankonmeOS) |
 | **bankonmecoin** | CryptoNote technology | [bankonmecoin](https://github.com/bankonmecoin) |
 | **dairef** | A general reference to programmable DAI | [dairef](https://github.com/dairef) |
@@ -440,7 +442,7 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 | 2023 | AUTOMINDx, AGLM, MASTERMIND — autonomous ML agents. [lablab.ai hackathon](https://lablab.ai/event/autonomous-agents-hackathon/frdcsa/agent-speak-toolkitbuilder-and-autopacker) |
 | 2024 | RAGE, funAGI, ezAGI, mindX, [llama3 hackathon](https://lablab.ai/event/llama-3-ai-hackathon/ezagi/ezagi-easy-augmented-generative-intelligence). [aGLM prototype](https://huggingface.co/aGLM) complete |
 | 2025 | ERC-8004 identity, x402 protocol, BANKON ASA 203977300, AgenticPlace |
-| 2026 | bankonOS revival — builds G through L, BDK6, SPINTRADE, PARSEC, bankonHEADs, GUToE |
+| 2026 | bankonOS revival — builds G through M (v1.0.0-rc1, Mill), BDK6, SPINTRADE, PARSEC, bankonHEADs, GUToE |
 
 ---
 
@@ -495,6 +497,7 @@ licence (derived from GPLv3): take it, own it, use it, share it.
 | AUTOMINDx | [mindx.pythai.net/automindx](https://mindx.pythai.net/automindx) — the origin of mindX, live |
 | RAGE | [rage.pythai.net](https://rage.pythai.net) — Retrieval Augmented Generative Engine, live |
 | orgmap | [Professor-Codephreak/orgmap](https://github.com/Professor-Codephreak/orgmap) — the master archivist's file mapping of every organization and repository |
+| repomapper | [cryptoAGI/repomapper](https://github.com/cryptoAGI/repomapper) — maps every repository of a GitHub organization or user, for people and machines · [this account, mapped](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md) |
 | GPT Agent | [Professor Codephreak](https://chatgpt.com/g/g-gNLDlpcAv-professor-codephreak) |
 | MASTERMIND GPT | [MASTERMIND](https://chatgpt.com/g/g-NO8ax8aMU-mastermind) |
 | GUToE | [Theory of Everything](https://share.streamlit.io/user/professor-codephreak-7336) |
@@ -507,7 +510,7 @@ licence (derived from GPLv3): take it, own it, use it, share it.
 ---
 
 <p align="center">
-  <em>90+ repositories &middot; 110 organizations &middot; Since 2004</em><br>
+  <em>100+ public repositories &middot; 110 organizations &middot; Since 2004</em><br>
   <strong>From MCSAP to bankonOS. From compiling Bitcoin wallets to hosting the agent economy.</strong><br>
   With <a href="https://opensea.io/item/matic/0x2953399124f0cbb46d2cbacd8a89cf0599974963/7675060345879017836756807061815685501584179421371855056758523057075189186561">Codephreak</a> in your pocket you have a PhD level computer scientist eager to answer any and all of your coding questions day or night 24 hours a day.
 </p>

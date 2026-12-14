@@ -342,12 +342,12 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 | **abaracadabra** | Utterance as expression of will | [abaracadabra](https://github.com/abaracadabra) |
 | **cypherpunk2048** | Standard | [cypherpunk2048](https://github.com/cypherpunk2048) |
 | **PARSEC wallet** | Evolution of the cryptocurrency wallet | [parsec-wallet](https://github.com/parsec-wallet) |
-| **SPINTRADE** | DEX + [smartmetamask](https://github.com/spintrade/smartmetamask) | [spintrade](https://github.com/spintrade) |
+| **SPINTRADE** | DEX + [smartmetamask](https://github.com/smartmetamask) | [spintrade](https://github.com/spintrade) |
 | **abstractionwallet** | Wallet abstraction research | [abstractionwallet](https://github.com/abstractionwallet) |
 | **LAIR3** | Layer 3 Blockchain Deployment Kit | [LAIR3](https://github.com/LAIR3) |
 | **IPFS** | Interplanetary file system archive — 77 repos | [interplanetaryfilesystem](https://github.com/interplanetaryfilesystem) · [map](https://github.com/cryptoAGI/interplanetaryfilesystem) |
 | **bankonme** | Privacy, integrity, security — 452 repos, 2014–2022, frozen | [bankonme](https://github.com/bankonme) · [map](https://github.com/cryptoAGI/bankonme) |
-| **bankonmeOS** | You can bankon.me | [bankonmeOS](https://github.com/bankonmeOS) |
+| **bankonmeOS** | You can bankon.me | bankonmeOS |
 | **bankonmecoin** | CryptoNote technology | [bankonmecoin](https://github.com/bankonmecoin) |
 | **dairef** | A general reference to programmable DAI | [dairef](https://github.com/dairef) |
 | **cryptocurrent** | Cryptocurrency development tools | [cryptocurrent](https://github.com/cryptocurrent) |
@@ -462,8 +462,8 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 
 ## Research & Credentials
 
-- [lablab.ai Autonomous Agents Hackathon](https://lablab.ai/u/@codephreak/clm24ptj8003pcm1aq0yo7f5n) — certificate
-- [Launch and Fund Your Own Startup](https://lablab.ai/u/@tokindex/ai-hackathons/launch-fund-ai-meets-robotics/certificate) — certificate
+- [lablab.ai Autonomous Agents Hackathon](https://web.archive.org/web/20250815181523/https://lablab.ai/u/@codephreak/clm24ptj8003pcm1aq0yo7f5n) — certificate
+- Launch and Fund Your Own Startup — certificate
 - [Hugging Face](https://huggingface.co/codephreakx) — IAML models
 - [Medium](https://gregorylmagnusson.medium.com/professor-codephreak-0a6d2faeb3b5) — articles
 - Research into [minaiml](https://github.com/minaiml) language [models](https://github.com/mlodels), [AUTOMINDx](https://github.com/AUTOMINDx), [Intelligent Agents](https://github.com/Jaimla), [WebGPU](https://github.com/webmindml/.github) and [AIOSML](https://github.com/aiosml)

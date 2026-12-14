@@ -316,7 +316,7 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 
 ## Organizations (110)
 
-> **The full map: [orgmap](https://github.com/Professor-Codephreak/orgmap)**, the master archivist's file mapping. Every organization and repository, filed in [12 concept domains](https://github.com/Professor-Codephreak/orgmap/blob/main/ARCHIVE.md), with each original work described and each research fork beside the upstream it studies.
+> **The full map: [orgmap](https://github.com/Professor-Codephreak/orgmap)**, the master archivist's file mapping. Every organization and repository, filed in [12 concept domains](https://github.com/Professor-Codephreak/orgmap/blob/main/ARCHIVE.md), with each original work described and each research fork beside the upstream it studies. Browse it live: [BANKON reference](https://professor-codephreak.github.io/orgmap/) · [Injective developer map](https://professor-codephreak.github.io/orgmap/injective/).
 >
 > **Maps by category**, made with [repomapper](https://github.com/cryptoAGI/repomapper): [Professor-Codephreak](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md) (this account's public repositories) · [bankonme](https://github.com/cryptoAGI/bankonme) (the frozen 2014–2022 archive) · [interplanetaryfilesystem](https://github.com/cryptoAGI/interplanetaryfilesystem) (the IPFS development archive)
 
@@ -495,7 +495,7 @@ licence (derived from GPLv3): take it, own it, use it, share it.
 | AgenticPlace | [agenticplace.pythai.net](https://agenticplace.pythai.net) |
 | AUTOMINDx | [mindx.pythai.net/automindx](https://mindx.pythai.net/automindx) — the origin of mindX, live (sign-in required) · public: [AUTOMINDx organization](https://github.com/AUTOMINDx) |
 | RAGE | [rage.pythai.net](https://rage.pythai.net) — Retrieval Augmented Generative Engine, live |
-| orgmap | [Professor-Codephreak/orgmap](https://github.com/Professor-Codephreak/orgmap) — the master archivist's file mapping of every organization and repository |
+| orgmap | [Professor-Codephreak/orgmap](https://github.com/Professor-Codephreak/orgmap) — the master archivist's file mapping of every organization and repository · [browse it live](https://professor-codephreak.github.io/orgmap/) |
 | repomapper | [cryptoAGI/repomapper](https://github.com/cryptoAGI/repomapper) — maps every repository of a GitHub organization or user, for people and machines · [this account, mapped](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md) |
 | GPT Agent | [Professor Codephreak](https://chatgpt.com/g/g-gNLDlpcAv-professor-codephreak) |
 | MASTERMIND GPT | [MASTERMIND](https://chatgpt.com/g/g-NO8ax8aMU-mastermind) |

@@ -251,7 +251,7 @@ hiding itself in an NFT and discovered as a <a href="https://huggingface.co/PYTH
 ## Current Focus
 
 - **[bankonOS](https://bankon.pythai.net)** — self-sovereign cryptocurrency banking OS on bootable USB; release candidate v1.0.0-rc1 (Build M: Mill)
-- **[x402](https://github.com/cypherpunk2048/x402)** — HTTP-native micropayment protocol (Algorand settlement)
+- **x402** — HTTP-native micropayment protocol (Algorand settlement) · 🔒 private until release · public: [x402-rails](https://github.com/cypherpunk2048/x402-rails)
 - **[PARSEC](https://github.com/parsec-wallet)** — sovereign universal wallet (Tauri + Rust, private — inspired by bankonVAULT + smartmetamask)
 - **[SPINTRADE](https://github.com/spintrade)** — Uniswap-fork DEX with bridge-aware routers
 - **[BDK6](https://github.com/lair3/BDK5)** — L3 blockchain deployment kit v6.6.6 (Kurtosis + Podman)
@@ -275,7 +275,7 @@ hiding itself in an NFT and discovered as a <a href="https://huggingface.co/PYTH
 | [**mindX**](https://github.com/abaracadabra/mindX) | Augmentic [intelligence](https://lablab.ai/event/internet-of-agents/mindx/mindx-augmentic-intelligence) orchestration |
 | [**funAGI**](https://github.com/pythaiml/funAGI) | Fundamental augmented generative intelligence framework |
 | [**ezAGI**](https://github.com/easyAGI/ezAGI) | Internal reasoning with logging of conclusions |
-| [**easyGLM**](https://github.com/autoGLM/easyGLM) | Easy General Learning Model |
+| **easyGLM** | Easy General Learning Model · 🔒 private until release · public: [easyGLM organization](https://github.com/easyGLM) |
 | [**lmagi**](https://github.com/llamagi/lmagi) | Ollama integration with ez |
 | [**deeprage**](https://github.com/Professor-Codephreak/deeprage) | Deep learning + RAGE search integration |
 | [**drAIML**](https://github.com/aimldr/draiml) | Healthcare consultation ML |
@@ -303,7 +303,7 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 | Project | Description |
 |---------|------------|
 | [**bankonOS**](https://bankon.pythai.net) | Bootable USB banking OS — builds A–M, v1.0.0-rc1 (Mill) |
-| [**x402**](https://github.com/cypherpunk2048/x402) | HTTP 402 micropayment protocol — 6 Algorand-settled services |
+| **x402** | HTTP 402 micropayment protocol — 6 Algorand-settled services · 🔒 private until release · public: [x402-rails](https://github.com/cypherpunk2048/x402-rails) |
 | [**PARSEC**](https://github.com/parsec-wallet) | Sovereign multi-chain wallet (Tauri + Rust, private) |
 | [**SPINTRADE**](https://github.com/spintrade) | Uniswap-fork DEX — bridge routers, Agglayer, Vault Bridge |
 | [**BDK6**](https://github.com/lair3/BDK5) | Blockchain Deployment Kit v6.6.6 — Polygon CDK, Kurtosis, Podman |
@@ -493,7 +493,7 @@ licence (derived from GPLv3): take it, own it, use it, share it.
 | Website | [gpt.pythai.net](https://gpt.pythai.net) |
 | bankonOS | [bankon.pythai.net](https://bankon.pythai.net) |
 | AgenticPlace | [agenticplace.pythai.net](https://agenticplace.pythai.net) |
-| AUTOMINDx | [mindx.pythai.net/automindx](https://mindx.pythai.net/automindx) — the origin of mindX, live |
+| AUTOMINDx | [mindx.pythai.net/automindx](https://mindx.pythai.net/automindx) — the origin of mindX, live (sign-in required) · public: [AUTOMINDx organization](https://github.com/AUTOMINDx) |
 | RAGE | [rage.pythai.net](https://rage.pythai.net) — Retrieval Augmented Generative Engine, live |
 | orgmap | [Professor-Codephreak/orgmap](https://github.com/Professor-Codephreak/orgmap) — the master archivist's file mapping of every organization and repository |
 | repomapper | [cryptoAGI/repomapper](https://github.com/cryptoAGI/repomapper) — maps every repository of a GitHub organization or user, for people and machines · [this account, mapped](https://github.com/Professor-Codephreak/repomapper/blob/main/codephreak/README.md) |

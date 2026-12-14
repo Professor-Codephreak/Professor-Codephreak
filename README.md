@@ -414,7 +414,6 @@ IAML [Professor Codephreak](https://huggingface.co/codephreakx) has embarked on 
 | **satoshigen** | Bitcoin ordinal inscription | [satoshigen](https://github.com/satoshigen) |
 | **Save the Glaciers** | Water is Life | [SaveGlaciers](https://github.com/SaveGlaciers) |
 | **SHAMBA LUV** | Abundance, fun, community vibe | [SHAMBA-LUV](https://github.com/SHAMBA-LUV) |
-| **S.M.A.I.R.T** | Solidity Machine Augmented Intelligence | [S-M-A-I-R-T](https://github.com/S-M-A-I-R-T) |
 | **solidml** | Solidity and machine learning reference (131 repos) | [solidml](https://github.com/solidml) |
 | **STORAGE STAR** | Decentralized storage | [STORAGESTAR](https://github.com/STORAGESTAR) |
 | **THCHAIN** | Blockchain infrastructure | [THCHAIN](https://github.com/THCHAIN) |
